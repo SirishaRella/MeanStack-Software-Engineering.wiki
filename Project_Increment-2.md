@@ -46,7 +46,7 @@ It has collaboration environment for content sharing.
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE_Project_Increment_2/ASE_PROJECT/Activity%20Diagram.PNG)
 
 # Testing
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE_Project_Increment_1/testcase.JPG) 
+![](https://github.com/SirishaRella/MeanStack/blob/master/HealthCare%20Management%20System/ASE_Project_Increment_1/testcase.JPG)
 
 # Implementation:
 Created application in Web Storm which has login page and registration page where user can register to use the services provided in the application.User can upload images of the disease(lab,X ray) reports and prescription. The text from prescription is extracted and stored in firebase as meta data. QR code is set to the metadata. User can access information based on the meta data. Implemented search functionality to filter data based on the searched key word.
